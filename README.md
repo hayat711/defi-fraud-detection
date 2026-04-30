@@ -2,13 +2,13 @@
 
 A comprehensive machine learning and deep learning framework for detecting fraudulent activities in Decentralized Finance (DeFi) protocols.
 
-## 심사 평가 항목: 데이터사이언스 공통 (Evaluation Criteria: Data Science Common)
+## 데이터사이언스 공통 (Evaluation Criteria: Data Science Common)
 
 This project focuses on demonstrating core data science competencies, specifically in designing a robust **Data Pipeline (Ingestion -> Preprocessing -> Storing -> Loading -> Transforming)** and implementing end-to-end machine learning/deep learning modeling. 
 
 > For complete project documentation, setup instructions, and architecture diagrams, please refer to the [Original README.md](README_detailed.md).
 
-### 🎯 Core Data Science Pipeline (Data Lifecycle)
+### Core Data Science Pipeline (Data Lifecycle)
 
 To ensure stable, reproducible, and scalable model training, the entire lifecycle of large-scale blockchain data was systematically engineered:
 
